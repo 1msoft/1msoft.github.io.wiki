@@ -3,4 +3,4 @@
 * [jhjh](jhjhjh)
 
 * ![jhjh](https://raw.githubusercontent.com/wiki/1msoft/1msoft.github.io/images/管理部.png)
-* [[bb/aa.md]]
+* [[fdfdf|bb/aa.md]]
